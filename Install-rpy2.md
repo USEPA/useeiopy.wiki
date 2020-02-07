@@ -9,3 +9,7 @@
 3. Open a command prompt and navigate to the whl file location (downloads).
 4. Switch to the python virtual environment if using one [ **workon venv_name** ]
 5. Install the whl [ **pip install rpy2-2.9.5-etc.whl** ]
+6. You must set environmental variables for R_USER and R_HOME in the computer registry.
+See this StackOverflow discussion for help. [How to setup environment variable R_user to use rpy2 in python](https://stackoverflow.com/questions/12698877/how-to-setup-environment-variable-r-user-to-use-rpy2-in-python)
+
+
